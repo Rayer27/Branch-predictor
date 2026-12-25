@@ -1,0 +1,15 @@
+# Build output from the course simulator
+*.o
+*.out
+bpsim
+build/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Agent files
+.claude/
